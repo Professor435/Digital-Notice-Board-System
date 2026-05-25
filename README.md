@@ -137,4 +137,4 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
-contact (professorshami435@gmail.com) for full version
+contact (professorshami435@gmail.com) for full version or FYP's
