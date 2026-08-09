@@ -6,7 +6,7 @@ A modern, fully functional **Digital Notice Board System** built with vanilla HT
 
 ---
 
-## ✨ Key Features
+## ✨ Key Features 
 
 | Feature | Description |
 |---------|-------------|
