@@ -7,7 +7,7 @@ A modern, fully functional **Digital Notice Board System** built with vanilla HT
 ---
 
 ## ✨ Key Features 
-
+ 
 | Feature | Description |
 |---------|-------------|
 | 🎨 **Glassmorphism UI** | Eye-catching translucent design with animated gradients and smooth transitions |
