@@ -4,7 +4,6 @@
 
 A modern, fully functional **Digital Notice Board System** built with vanilla HTML, CSS, and JavaScript. Designed for offices, schools, hospitals, and organizations to replace traditional cork boards with an interactive, real-time digital solution.
 
----
 
 ## ✨ Key Features   
  
